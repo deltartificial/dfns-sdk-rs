@@ -1,6 +1,6 @@
 # Dfns SDK Rust
 
-![Build status](https://img.shields.io/badge/build-passing-brightgreen?style=flat) ![License](https://img.shields.io/badge/license-MIT-blue?style=flat) ![Coverage](https://codecov.io/gh/deltartificial/dfns-sdk-rs/branch/main/graph/badge.svg) [![Crates.io](https://img.shields.io/badge/crates.io-FF6C2C?style=flat&logo=rust&logoColor=white)](https://crates.io/crates/dfns-sdk-rs) [![Downloads](https://img.shields.io/crates/d/dfns-sdk-rs?style=flat&color=FF6C2C)](https://crates.io/crates/dfns-sdk-rs)
+![Build status](https://img.shields.io/badge/build-passing-brightgreen?style=flat) ![License](https://img.shields.io/badge/license-MITNC--1.0-red?style=flat) ![Coverage](https://codecov.io/gh/deltartificial/dfns-sdk-rs/branch/main/graph/badge.svg) [![Crates.io](https://img.shields.io/badge/crates.io-FF6C2C?style=flat&logo=rust&logoColor=white)](https://crates.io/crates/dfns-sdk-rs) [![Downloads](https://img.shields.io/crates/d/dfns-sdk-rs?style=flat&color=FF6C2C)](https://crates.io/crates/dfns-sdk-rs)
 
 
 
